@@ -1,0 +1,13 @@
+{
+  "name": "html1-dev-server",
+  "version": "1.0.0",
+  "description": "Development server with SSE for live reload",
+  "main": "sse-server.js",
+  "scripts": {
+    "start": "node sse-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "chokidar": "^3.5.3"
+  }
+}

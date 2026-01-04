@@ -1,0 +1,46 @@
+2026-01-04 08:16:12,618 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2026-01-04 08:16:12,656 INFO supervisord started with pid 1
+2026-01-04 08:16:13,667 INFO spawned: 'nginx' with pid 7
+2026-01-04 08:16:13,680 INFO spawned: 'sse-server' with pid 8
+2026-01-04 08:16:15,292 INFO success: nginx entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:16:15,295 INFO success: sse-server entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:16:25,836 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2026-01-04 08:16:25,875 INFO supervisord started with pid 1
+2026-01-04 08:16:26,884 INFO spawned: 'nginx' with pid 7
+2026-01-04 08:16:26,893 INFO spawned: 'sse-server' with pid 8
+2026-01-04 08:16:27,357 WARN received SIGQUIT indicating exit request
+2026-01-04 08:16:27,359 INFO waiting for nginx, sse-server to die
+2026-01-04 08:16:27,377 WARN stopped: sse-server (terminated by SIGTERM)
+2026-01-04 08:16:27,520 INFO stopped: nginx (exit status 0)
+2026-01-04 08:16:28,591 INFO success: nginx entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:16:28,595 INFO success: sse-server entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:21:00,037 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2026-01-04 08:21:00,089 INFO supervisord started with pid 1
+2026-01-04 08:21:00,693 WARN received SIGQUIT indicating exit request
+2026-01-04 08:21:00,705 INFO waiting for nginx, sse-server to die
+2026-01-04 08:21:00,749 WARN stopped: sse-server (terminated by SIGTERM)
+2026-01-04 08:21:00,925 INFO stopped: nginx (exit status 0)
+2026-01-04 08:21:01,100 INFO spawned: 'nginx' with pid 7
+2026-01-04 08:21:01,112 INFO spawned: 'sse-server' with pid 8
+2026-01-04 08:21:02,328 INFO success: nginx entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:21:02,343 INFO success: sse-server entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:25:18,458 WARN received SIGQUIT indicating exit request
+2026-01-04 08:25:18,598 INFO waiting for nginx, sse-server to die
+2026-01-04 08:25:19,087 WARN stopped: sse-server (terminated by SIGTERM)
+2026-01-04 08:25:19,409 INFO stopped: nginx (exit status 0)
+2026-01-04 08:25:19,498 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2026-01-04 08:25:19,536 INFO supervisord started with pid 1
+2026-01-04 08:25:20,546 INFO spawned: 'nginx' with pid 7
+2026-01-04 08:25:20,588 INFO spawned: 'sse-server' with pid 8
+2026-01-04 08:25:21,788 INFO success: nginx entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:25:21,803 INFO success: sse-server entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:27:11,705 CRIT Supervisor is running as root.  Privileges were not dropped because no user is specified in the config file.  If you intend to run as root, you can set user=root in the config file to avoid this message.
+2026-01-04 08:27:11,755 INFO supervisord started with pid 1
+2026-01-04 08:27:12,283 WARN received SIGQUIT indicating exit request
+2026-01-04 08:27:12,287 INFO waiting for nginx, sse-server to die
+2026-01-04 08:27:12,336 WARN stopped: sse-server (terminated by SIGTERM)
+2026-01-04 08:27:12,465 INFO stopped: nginx (exit status 0)
+2026-01-04 08:27:12,772 INFO spawned: 'nginx' with pid 7
+2026-01-04 08:27:12,802 INFO spawned: 'sse-server' with pid 8
+2026-01-04 08:27:14,696 INFO success: nginx entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+2026-01-04 08:27:14,699 INFO success: sse-server entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
